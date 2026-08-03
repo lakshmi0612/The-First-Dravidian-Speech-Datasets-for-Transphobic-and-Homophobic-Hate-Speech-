@@ -1,0 +1,31 @@
+# Core Deep Learning
+torch>=2.8.0
+torchaudio>=2.8.0
+torchvision>=0.23.0
+
+# Hugging Face
+transformers>=4.55.0
+datasets>=4.0.0
+tokenizers>=0.21.0
+accelerate>=1.10.0
+
+# Audio Processing
+librosa>=0.11.0
+soundfile>=0.13.1
+ffmpeg-python>=0.2.0
+webrtcvad>=2.0.10
+
+# Scientific Computing
+numpy>=2.0.0
+scipy>=1.13.0
+pandas>=2.2.0
+
+# Machine Learning
+scikit-learn>=1.7.0
+
+# Visualization
+matplotlib>=3.9.0
+
+# Utilities
+tqdm>=4.67.0
+PyYAML>=6.0
